@@ -1,0 +1,215 @@
+%-------------------------
+% Resume in Latex
+% Author : andythropic
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+\setlength{\footskip}{4.08003pt}
+
+\usepackage[T1]{fontenc}
+\usepackage[scaled]{helvet}
+\renewcommand{\familydefault}{\sfdefault}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{xcolor} % for custom named colors
+
+% Define your accent color here:
+\definecolor{AccentColor}{RGB}{0, 32, 96} % Navy Blue
+% Or use: {RGB}{0, 100, 0} for Dark Green
+% Or use: {RGB}{128, 0, 32} for Burgundy
+
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.7in}
+\addtolength{\evensidemargin}{-0.7in}
+\addtolength{\textwidth}{1.4in}
+\addtolength{\topmargin}{-.7in}
+\addtolength{\textheight}{1.4in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+\titleformat{\section}
+  {\color{AccentColor}\vspace{-4pt}\scshape\raggedright\large}
+  {}{0em}{}[\color{AccentColor}\titlerule \vspace{-5pt}]
+
+\pdfgentounicode=1
+\titlespacing*{\section}{0pt}{4pt plus 1pt minus 1pt}{10pt plus 1pt minus 1pt}
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{\item\small{{#1 \vspace{-2pt}}}}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+  \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+    \textbf{#1} & #2 \\
+    \textit{\small#3} & \textit{\small #4} \\
+  \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+  \item
+  \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+    \small#1 & #2
+  \end{tabular*}\vspace{-7pt}
+}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=*,itemsep=0pt,topsep=2pt]}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+    {\Huge \scshape \textcolor{AccentColor}{\textbf{JOÃO DIAS}}} \\ \vspace{1pt}
+    \small
+    \href{joaomadias.dac@gmail.com}{joaomadias.dac@gmail.com} $|$
+    \href{https://www.linkedin.com/in/jo%C3%A3o-dias-181998162/}{linkedin} $|$
+    +351 927740086 $|$
+    \href{https://github.com/Diaj3}{github}
+\end{center}
+
+%-----------EDUCATION-----------
+\section{Education}
+\resumeSubHeadingListStart
+  \resumeSubheading
+    {University of aveiro}{2017-2020}
+    {B.S. Software Engineering}{Aveiro, Portugal}
+    \resumeItemListStart
+      \resumeItem{Relevant Coursework: DSA, Distributed Systems, OOP, Machine Learning, Databases}
+      \resumeItem{Clubs: NEI-AAUAv}
+    \resumeItemListEnd
+
+  \resumeSubheading
+    {Escola EB 2,3/S Eng.o Dionísio Augusto Cunha}{2014-2017}
+    {Sciences and Technologies}{Viseu, Portugal}
+\resumeSubHeadingListEnd
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+\resumeSubHeadingListStart
+
+\resumeSubheading
+  {The Mill Adventure}{July 2023 -- Present}
+  {Senior Backend Developer}{}
+\resumeItemListStart
+
+\resumeItem{Integrated third-party game service providers into an \textbf{event-driven distributed gaming platform}, ensuring reliable cross-provider gameplay delivery for a system supporting \textbf{hundreds of thousands of users} in production.}
+
+\resumeItem{Supported platform reliability through \textbf{on-call rotations}, responding to production incidents and maintaining stability across live gaming services.}
+
+\resumeItem{Contributed to early-stage platform development across multiple domains, including implementation of \textbf{payment gateway integrations} and backend service components.}
+
+\resumeItem{After internal team specialization, focused on the Games team, developing and maintaining core backend systems for game delivery and platform reliability.}
+
+\resumeItem{Developed and maintained internal back-office tools for game and content management, improving operational efficiency for support and operations teams.}
+
+\resumeItem{\textbf{Technologies Used:} TypeScript (Node.js), AWS Lambda, GraphQL, DynamoDB, MongoDB, Angular}
+
+\resumeItemListEnd
+
+
+\resumeSubheading
+  {LUGGit}{July 2021 -- 2023}
+  {Full Stack Developer}{}
+\resumeItemListStart
+
+\resumeItem{Worked on a microservices-based backend supporting expansion to \textbf{new countries and cities}, contributing to multiple services across the platform.}
+
+\resumeItem{Built and maintained integrations with third-party communication and platform services, developing backend APIs and workflows supporting core product functionality.}
+
+\resumeItem{Delivered end-to-end product features in collaboration with frontend teams, leading development efforts with two other engineers on a platform initiative.}
+
+\resumeItem{\textbf{Technologies Used:} TypeScript (Node.js), React, Koa, NATS, Next.js, Firebase}
+
+\resumeItemListEnd
+
+
+\resumeSubheading
+  {Devoteam}{November 2020 -- June 2021}
+  {Backend Developer}{}
+\resumeItemListStart
+
+\resumeItem{Designed and implemented backend services and API infrastructure for a project management web application.}
+
+\resumeItem{Developed frontend logic and implemented decision-making workflows for a chatbot system with dynamic response behavior.}
+
+\resumeItem{Worked directly with client stakeholders to gather requirements, define deliverables, and ensure timely project execution.}
+
+\resumeItem{\textbf{Technologies Used:} Python (Odoo, FastAPI), JavaScript, BigQuery, DialogFlow}
+
+\resumeItemListEnd
+
+
+\resumeSubheading
+  {Freelance - University of Aveiro}{June 2020 -- November 2020}
+  {Full Stack Developer}{}
+\resumeItemListStart
+
+\resumeItem{Built a web-based system for centralized management of network equipment within a university environment. Following initial delivery, continued development was commissioned to support \textbf{day-to-day operational use} within the university.}
+
+\resumeItem{\textbf{Technologies Used:} Python (Django, Gunicorn), JavaScript (AJAX, D3.js), Docker, Postgres}
+
+\resumeItemListEnd
+
+
+\resumeSubheading
+  {Officelan}{July 2019 -- September 2019}
+  {Software Engineer Intern}{}
+\resumeItemListStart
+
+\resumeItem{Developed a web-based stock management system to improve inventory accuracy and operational efficiency.}
+
+\resumeItem{\textbf{Technologies Used:} Python (Django), JavaScript, jQuery, HTML, CSS}
+
+\resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+%-----------SKILLS-----------
+\section{Skills}
+\begin{itemize}[leftmargin=0.15in, label={}]
+\small{\item{
+\textbf{Languages}: Typescript, Python \\
+\textbf{Frameworks/Libraries}: Node.js, Django, React, Angular \\
+\textbf{Tools/Technologies}: Git, AWS, Linux, GraphQL, MongoDB, Firebase, GCP
+}}
+\end{itemize}
+
+%-----------AWARDS-----------
+\section{Awards}
+\begin{itemize}[leftmargin=0.15in, label={}]
+\small{\item{
+
+\textbf{WANTED Viseu Dão Lafões}: Regional entrepreneurship and innovation program focused on startup ideation, validation, and pitch development through structured workshops and mentorship; placed 3rd in final competition.
+}}
+\end{itemize}
+
+\end{document}
